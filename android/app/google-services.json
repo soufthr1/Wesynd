@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "70859533894",
+    "project_id": "wesynd-residence-cd36b",
+    "storage_bucket": "wesynd-residence-cd36b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70859533894:android:a7873357a533df77076447",
+        "android_client_info": {
+          "package_name": "com.wesynd.wesynd_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "70859533894-uhi4i83cc0hlrv5i4ir6klnso19t2lo3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhP5yy8fBrWBQ3UYB3LC4wNAt2gx1jFBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "70859533894-uhi4i83cc0hlrv5i4ir6klnso19t2lo3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
