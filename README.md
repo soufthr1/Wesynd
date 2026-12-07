@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wesynd — gestion de copropriété
 
 Application Flutter Android en français pour suivre les dépenses de résidence,
@@ -33,3 +34,7 @@ flutter test
 flutter run
 flutter build apk --release
 ```
+=======
+# Wesynd
+application de gestion syndic
+>>>>>>> 19fa124e566e8014c315f22267d1cf68727a0a5e
